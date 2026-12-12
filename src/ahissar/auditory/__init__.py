@@ -1,0 +1,1 @@
+"""Namespace for ahissar.auditory."""

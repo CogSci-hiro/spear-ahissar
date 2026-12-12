@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling==1.29.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ahissar"
+version = "0.1.0"
+description = "Research package for reproducing Ahissar's neuronal phase-locked loop"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["numpy", "scipy", "pyyaml"]
+
+[project.optional-dependencies]
+biophysical = ["brian2"]
+acceleration = ["numba"]
+audio = ["soundfile"]
+results = ["xarray", "zarr"]
+visualisation = ["matplotlib"]
+
+[dependency-groups]
+dev = ["pytest", "pytest-cov", "ruff", "build"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ahissar"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

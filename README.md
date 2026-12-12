@@ -35,3 +35,6 @@ specify extras such as `path/to/ahissar-0.1.0-py3-none-any.whl[biophysical,audio
 Python modules live in `src/ahissar/`. Use `reproductions/` and `experiments/`
 for reproducible workflows, and `data/` and `outputs/` for local inputs and
 generated artifacts. Keep generated files out of Git.
+
+See the [shared backend contract](docs/core-contract.md) for sensory events,
+configuration, provenance, and per-cycle results.
